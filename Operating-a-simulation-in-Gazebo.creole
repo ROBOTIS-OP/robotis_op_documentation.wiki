@@ -2,14 +2,24 @@ We are using a slightly modfied version of the [[darwin_gazebo package | http://
 
 Starting the simulator
 {{{
-roslaunch robotis_op_gazebo darwin_gazebo.launch 
+ roslaunch robotis_op_gazebo robotis_op_gazebo_position_control_soccer_field.launch 
 }}}
 
 Wait until all controllers are loaded, then press the play button in Gazebo.
+During the first star it may take longer, since the models have to be downloaded from the database.
+If you don't want any enviorment around the robot start
+{{{
+ roslaunch robotis_op_gazebo robotis_op_gazebo_position_control_empty_world.launch 
+}}}
 
 To start the walking demo
 {{{
-rosrun darwin_gazebo walker_demo.py
+rosrun robotis_op_gazebo robotis_op_gazebo_walking_node
+}}}
+
+Alternatively, you can start the robot with trajectory controllers
+{{{
+roslaunch robotis_op_gazebo robotis_op_gazebo_trajectory_control_empty_world.launch 
 }}}
 
 Furthermore, you can control the robot similar to the real robot (see [[controlling the real robot | https://github.com/ROBOTIS-OP/robotis_op_framework/wiki/Operating-the-robot]]).
