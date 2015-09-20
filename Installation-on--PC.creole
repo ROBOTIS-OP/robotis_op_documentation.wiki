@@ -11,7 +11,7 @@ For using ROS on a Notebook or Desktop PC we recommend Ubuntu 14.04 LTS. This op
 Now, you can install [[ROS Indigo | http://wiki.ros.org/indigo/Installation/Ubuntu]]. Therefore, run the following commands in the terminal
 {{{
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
-wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
+sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
 sudo apt-get update
 sudo apt-get install ros-indigo-desktop-full
 sudo apt-get install git ros-indigo-desktop-full ros-indigo-gazebo-ros ros-indigo-gazebo-plugins ros-indigo-gazebo-ros ros-indigo-gazebo-ros-control ros-indigo-hector-gazebo ros-indigo-hector-gazebo-plugins ros-indigo-effort-controllers ros-indigo-joint-state-controller ros-indigo-joint-state-publisher ros-indigo-turtlebot-teleop
