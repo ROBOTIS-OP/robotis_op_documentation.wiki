@@ -1,6 +1,4 @@
 = Installation =
-**Note: this is a preliminary version.**
-
 
 == ROS ==
 The robot is shipped with Ubuntu 12.04 LTS, the latest ROS version supported is [[ROS Hydro | http://wiki.ros.org/hydro/Installation/Ubuntu]]. To install ROS Hydro and the necessary additional packages, run the following commands in the terminal
