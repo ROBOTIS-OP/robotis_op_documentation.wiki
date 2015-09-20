@@ -1,4 +1,3 @@
-We are using a slightly modfied version of the [[darwin_gazebo package | http://www.generationrobots.com/en/content/83-carry-out-simulations-and-make-your-darwin-op-walk-with-gazebo-and-ros ]] by generation robotics.
 
 Starting the simulator
 {{{
