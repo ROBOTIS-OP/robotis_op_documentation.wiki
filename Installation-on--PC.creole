@@ -1,8 +1,7 @@
 = Installation =
-**Note: this is a preliminary version.**
 
 ==Linux Ubuntu==
-For using ROS on a Notebook or Desktop PC we recommend Ubuntu 14.04 LTS. This operating system is free, can be installed besides or Windows or Mac OS and it’s well tested for the use with ROS. 
+For using ROS on a Notebook or Desktop PC we recommend Ubuntu 14.04 LTS. This operating system is free, can be installed besides Windows or Mac OS and it’s well tested for the use with ROS. 
 *Download [[Ubuntu 14.04 LTS  | http://www.ubuntu.com/download/desktop/]]
 *Create a bootable DVD [[bootable DVD | http://www.ubuntu.com/download/desktop/burn-a-dvd-on-windows]] or [[USB Drive | http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows]]
 *[[Install Ubuntu 14.04 | http://www.ubuntu.com/download/desktop/install-ubuntu-desktop]] on the PC 
