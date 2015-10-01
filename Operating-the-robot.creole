@@ -35,7 +35,7 @@ In the RViz control panel on the left side you can change “Fixed Frame” from
 ===High-level operation===
 Start the Teleoperation modus
 {{{
-roslaunch robotis_op_ui_launch robotis_op_teleop.launch 
+roslaunch robotis_op_teleop robotis_op_teleop_keyboard
 }}}
 Usage instructions will show up in the terminal
 
