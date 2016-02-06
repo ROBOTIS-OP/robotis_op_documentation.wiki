@@ -11,14 +11,15 @@ If you don't want any enviorment around the robot start
  roslaunch robotis_op_gazebo robotis_op_gazebo_position_control_empty_world.launch 
 }}}
 
-To start the walking demo
+To start the walking node
 {{{
-rosrun robotis_op_gazebo robotis_op_gazebo_walking_node
+ rosrun  robotis_op_simulation_walking walker.py 
 }}}
 
-Alternatively, you can start the robot with trajectory controllers
+Alternatively, you can start the robot with trajectory controllers.
 {{{
 roslaunch robotis_op_gazebo robotis_op_gazebo_trajectory_control_empty_world.launch 
-}}}
+}}} 
+However, walking is only supported with the position controllers.
 
-Furthermore, you can control the robot similar to the real robot (see [[controlling the real robot | https://github.com/ROBOTIS-OP/robotis_op_framework/wiki/Operating-the-robot]]).
+Furthermore, you can control the robot similar to the real robot (see [[controlling the real robot | https://github.com/ROBOTIS-OP/robotis_op_documentation/wiki/Operating-the-robot]]).
